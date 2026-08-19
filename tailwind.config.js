@@ -10,7 +10,7 @@ export default {
             colors: {
                 'banca-escuro': '#0c3d7a',
                 'banca-medio': '#2a6ebf',
-                'banca-claro': '#70a8ff',
+                'banca-claro': '#000000',
             },
         },
     },
